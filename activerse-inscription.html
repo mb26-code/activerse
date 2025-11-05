@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF8" />
+    <title> Activerse | Inscription </title>
+    <link rel="stylesheet" href="/fichier/activerse-inscription-styles.css"/>
+    <link rel='icon' href='/fichier/activerse_logo.png' type='image/x-icon'/>
+    <script src="/fichier/activerse-inscription-script.js"></script>
+  </head>
+
+  <body>
+    <h1> Inscription </h1>
+    <div id="renseignementPlease"> Veuillez renseigner vos informations </div>
+
+    <br>
+    <label> Mail: </label>
+    <input type="text" id="champMail" size="40" 
+    maxlength="50" 
+    placeholder="Exemple: nathalie.chevalier@gmail.com">
+
+    <br>
+    <br>
+    <label> Mot de passe: </label>
+    <input type="password" id="champMDP" size="12" 
+    maxlength="50" 
+    placeholder="MDP">
+
+    <br>
+    <br>
+    <label> Confirmation mot de passe: </label>
+    <input type="password" id="champConfirmationMDP" size="12" 
+    maxlength="50" 
+    placeholder="MDP">
+
+    <br>
+    <br>
+    <label> Prénom: </label>
+    <input type="text" id="champPrenom" size="20" 
+    maxlength="30" 
+    placeholder="...">
+
+    <br>
+    <br>
+    <label> Nom: </label>
+    <input type="text" id="champNom" size="20" 
+    maxlength="30" 
+    placeholder="...">
+
+    <br>
+    <br>
+    <label> Telephone: </label>
+    <input type="text" id="champTelephone" size="13" 
+    maxlength="15" 
+    placeholder="...">
+
+    <br>
+    <br>
+    <button onclick="inscription();"> S'inscrire </button>
+    
+    <br>
+    <label id="zoneResultatInscription"></label>
+  </body>
+</html>

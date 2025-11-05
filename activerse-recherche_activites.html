@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF8" />
+    <title> Activerse | Recherche d'activités </title>
+    <link rel="stylesheet" href="/fichier/activerse-recherche_activites-styles.css"/>
+    <link rel='icon' href='/fichier/activerse_logo.png' type='image/x-icon'/>
+    <script src="/fichier/activerse-recherche_activites-script.js" defer></script>
+  </head>
+
+  <body>
+    <h1> Recherche d'activité </h1>
+
+    <label id="annonceCriteres"> Critères de recherche </label>
+    <br>
+    
+    <br>
+    <div id="zoneChoixTypeActivite">
+      <label> Type d'activité </label>
+
+      <div id="zoneListesTypesActivite">
+        <select id="listeTypesActivite_0"> </select>
+        <!-- Il peut y en avoir (et il y en aura certainement) davantage. -->
+      </div>
+
+      <div id="zoneConfirmationChoixTypeActivite">
+        <label> Choix: </label>
+        <label id="confirmationTypeActiviteChoisi"> </label>
+      </div>
+    </div>
+
+    <br>
+    <div id="zonePeriode">
+      <label> ~ Période ~ </label>
+
+      <br>
+      <label> Début: </label>
+      <br>
+      <input type="date" id="champDateDebut">
+
+      <br>
+      <label> Fin: </label>
+      <br>
+      <input type="date" id="champDateFin">
+    </div>
+
+    <br>
+    <div id="zoneChoixCommune">
+      <label> Commune: </label>
+      <br>
+      <select id="listeCommunes"> </select>
+    </div>
+
+    <br>
+    <br>
+    <button onclick="rechercher();"> Rechercher </button>
+
+    <br>
+    <br>
+    <div id="zoneResultatRecherche"> </div>
+  </body>
+</html>

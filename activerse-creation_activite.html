@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF8" />
+    <title> Activerse | Création d'activité </title>
+    <link rel="stylesheet" href="/fichier/activerse-creation_activite-styles.css"/>
+    <link rel='icon' href='/fichier/activerse_logo.png' type='image/x-icon'/>
+    <script src="/fichier/activerse-creation_activite-script.js" defer></script>
+  </head>
+
+  <body>
+    <h1> Création d'une activité </h1>
+
+    <label> Renseignez les informations concernant votre activité! </label>
+    <br>
+
+    <br>
+    <div id="zoneNom">
+      <label> Nom: </label>
+      <input type="text" id="champNom" placeholder="..." size="42"
+      maxlength="100">
+    </div>
+
+    <br>
+    <div id="zoneChoixTypeActivite">
+      <label> Type d'activité </label>
+
+      <div id="zoneListesTypesActivite">
+        <select id="listeTypesActivite_0"> </select>
+        <!-- Il peut y en avoir (et il y en aura certainement) davantage. -->
+      </div>
+
+      <div id="zoneConfirmationChoixTypeActivite">
+        <label id="labelConfirmationTypeActivite"> Choix: </label>
+        <label id="confirmationTypeActiviteChoisi"> </label>
+      </div>
+    </div>
+
+    <br>
+    <div id="zoneDate">
+      <label> Date: </label>
+      <input type="date" id="champDate">
+    </div>
+
+    <br>
+    <div id="zoneChoixCommune">
+      <label> Commune: </label>
+      <select id="listeCommunes"> </select>
+    </div>
+
+    <br>
+    <div id="zoneDescription">
+      <label> Description: </label>
+      <br>
+      <textarea id="champDescription" placeholder="..." cols="70" rows="10"></textarea>
+    </div>
+
+    <br>
+    <br>
+    <button onclick="creer();"> Créer </button>
+
+    <br>
+    <br>
+    <div id="zoneResultatCreation"> </div>
+  </body>
+</html>
